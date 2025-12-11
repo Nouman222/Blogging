@@ -1,0 +1,521 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+body{
+    font-family: "Poppins";
+    overflow-x: hidden;
+    width: 100%;
+}
+/* TOP SECTION */
+.top_section{
+    background-image: url(assests/banner.jpg);
+    color: white;
+    height:90vh;
+    text-align: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+/* HEADER SECTION */
+nav{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 15px;
+}
+nav ul{
+    display: flex;
+    gap: 15px;
+}
+nav ul li{
+    list-style-type: none;
+}
+nav ul li a{
+    text-decoration: none;
+    color: white;
+}
+nav ul li a:hover{
+    text-decoration:underline blueviolet;
+    color: white;
+}
+.navbtn{
+    display: flex;
+    gap: 15px;
+}
+.navbtn button{
+    background-color: black;
+    font-weight: bold;
+    color: white;
+    padding: 5px 12px;
+}
+.toggle{
+    display: none;
+}
+/* TOP TITLE */
+.toptitle{
+    margin-top: 18%;
+    display: flex;
+    flex-direction: column;
+    align-items:center;
+    gap: 15px;
+}
+.toptitle h2{
+    font-weight: 900;
+    color: rgb(255, 255, 255);
+}
+.toptitle h3{
+    font-weight: 400;
+}
+.toptitle .toptitle_btn{
+    padding:5px 10px;
+    background-color: white;
+    border: none;
+}
+/* socail section */
+.social ul{
+    display: flex;
+    justify-content: end;
+}
+.social ul li{
+    position: relative;
+    top: 20px;
+    list-style-type: none;
+    font-size: 12px;
+}
+.social ul li a{
+    text-decoration: none;
+    color: black;
+}
+/* CARDS SECTION */
+.travelcards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    padding: 40px 20px;
+    gap: 40px;
+}
+
+.cardbody{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    border: 1px solid ;
+    border-radius: 8px;
+    transition: transform 1s;
+}
+.cardbody:hover{
+    transform: scale(1.02);
+}
+.cardimage{
+    margin: 5px 2px;
+    width:98%;
+    height: 230px;
+    background-image: url(assests/banner.jpg);
+    background-size:cover;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: space-between;
+    color: white;
+    border-radius: 8px;
+}
+.cardtag{
+    display: flex;
+    gap: 8px;
+}
+.cardtags{
+    padding: 10px;    
+}
+.gallary img{
+    width:30px;
+    height: 30px;
+    border-radius: 50%;
+    margin: 10px;
+}
+.cardtitle{
+    color: black;
+    font-weight: bold;
+    padding: 10px;
+}
+.cardabout{
+    font-size: 12px;
+    padding: 10px;
+    display: flex;
+    gap: 5px;
+}
+.cardabout img{
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+}
+.cardbody p,a{
+    padding:10px;
+}
+/* LOAD MORE SECTION */
+.loadmorebtn{
+    text-align: center;
+}
+.loadmorebtn button{
+    padding: 8px 25px;
+    background-color: white;
+}
+/* TRAVEL BANNER SECTION */
+.travel_banner{
+    margin: auto;
+    margin-top: 50px;
+    width: 80vw;
+    height: 50vh;
+    background-image: url(assests/Image.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    color: white;
+}
+.travel_banner .travel_title{
+    font-weight: bold;
+    font-size: 25px;
+}
+.travelstitle{
+    font-weight: bold;
+    font-size: 25px;
+}
+.travel_banner p{
+    width: 50%;
+}
+.travel_banner .travel_btn{
+    background-color: white;
+    color: rgb(115, 79, 213);
+    padding: 10px 20px;
+}
+/* CITY SECTION */
+.city_section{
+    width:80vw;
+    display: flex;
+    flex-direction: column;
+    margin:50px 130px;
+}
+.citycards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+}
+
+.citycard_body{
+    display: flex;
+    align-items: center;
+    width:100%;
+    height: 150px;
+    background-image: url(assests/Image.jpg);
+}
+.citycard{
+    text-align: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    color: white;
+    font-size: 18px;
+    padding: 0px 20px;
+}
+/* BLOG SECTION */
+.blog-section {
+    margin: auto;
+    margin-top: 50px;
+    width:100%;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+    margin-top: 30px;
+    padding: 0 15px;
+}
+
+/* LEFT BOX */
+.left-box {
+    background: #fff;
+    padding: 20px;
+    border: 1px solid #ddd;
+}
+
+.big-img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.time {
+    font-size: 12px;
+    margin-top: 10px;
+}
+
+.title {
+    margin: 10px 0;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.desc {
+    color: #444;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.view-btn {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+    text-decoration: none;
+    color: black;
+}
+
+.small-list {
+    margin-top: 20px;
+}
+
+.small-item {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.small-item img {
+    width: 120px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.small-item h4 {
+    font-size: 14px;
+    margin: 0;
+}
+
+/* RIGHT BOX */
+.right-box {
+    background: #fff;
+    padding: 20px;
+    border: 1px solid #ddd;
+    height: 50%;
+}
+
+.right-title {
+    font-size: 18px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.side-post {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.side-post img {
+    width: 120px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.side-post h4 {
+    font-size: 14px;
+    margin: 0;
+}
+/* FOOTER */
+footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: black;
+    color: white;
+     padding: 50px 50px ;
+}
+footer ul{
+    display: flex;
+    
+}
+footer ul li{
+    list-style-type: none;
+   
+}
+footer ul li a{
+    list-style-type: none;
+    text-decoration: none;
+    color: white;
+   
+}
+
+
+   /* MEDIA QUERIES – RESPONSIVE DESIGN */
+
+/* ----------- Large Tablets (max-width: 1024px) ----------- */
+@media (max-width: 1024px) {
+
+    nav ul {
+        gap: 10px;
+    }
+
+    .travelcards {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px;
+    }
+
+    .citycards {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .blog-section {
+        grid-template-columns: 1fr;
+    }
+
+    .right-box {
+        height: auto;
+    }
+}
+
+/* ----------- Tablets (max-width: 768px) ----------- */
+@media (max-width: 768px) {
+
+    /* NAVIGATION */
+    nav {
+        justify-content: space-between;
+        padding: 15px;
+    }
+
+    nav ul,
+    .navbtn {
+        display: none; /* Hide menu on mobile */
+    }
+
+    .toggle {
+        display: block;
+        cursor: pointer;
+        font-size: 18px;
+        font-weight: bold;
+        color: white;
+    }
+
+    /* TOP TITLE */
+    .toptitle {
+        margin-top: 30%;
+    }
+
+    .toptitle h2 {
+        font-size: 22px;
+    }
+
+    /* CARDS SECTION */
+    .travelcards {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+        padding: 20px;
+    }
+
+    .cardimage {
+        width: 100%;
+    }
+
+    /* CITY SECTION */
+    .city_section {
+        width: 100%;
+        margin: 30px auto;
+        padding: 0 20px;
+    }
+
+    .citycards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* BLOG SECTION */
+    .blog-section {
+        grid-template-columns: 1fr;
+    }
+
+    .right-box {
+        margin-top: 20px;
+    }
+
+    /* TRAVEL BANNER */
+    .travel_banner p {
+        width: 80%;
+    }
+
+    /* FOOTER */
+    footer {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+}
+
+/* ----------- Mobile (max-width: 480px) ----------- */
+@media (max-width: 480px) {
+
+    /* TOP BANNER */
+    .toptitle h2 {
+        font-size: 18px;
+    }
+
+    .toptitle h3 {
+        font-size: 14px;
+    }
+
+    /* CARDS */
+    .travelcards {
+        grid-template-columns: 1fr;
+        padding: 15px;
+        gap: 20px;
+    }
+
+    .cardbody {
+        width: 100%;
+    }
+
+    /* CITY SECTION */
+    .citycards {
+        grid-template-columns: 1fr;
+    }
+
+    .citycard_body {
+        width: 100%;
+    }
+
+    /* BLOG SECTION */
+    .small-item img,
+    .side-post img {
+        width: 90px;
+        height: 60px;
+    }
+
+    .title {
+        font-size: 18px;
+    }
+
+    .desc {
+        font-size: 13px;
+    }
+
+    /* TRAVEL BANNER */
+    .travel_banner {
+        height: auto;
+        padding: 40px 20px;
+        text-align: center;
+    }
+
+    .travel_banner p {
+        width: 100%;
+    }
+
+    /* FOOTER */
+    footer ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+
+
+
+
+
